@@ -11,6 +11,7 @@ edition = "2021"
 
 [dependencies]
 clap = { version = "4", features = [ "derive", "env" ] }
+listenfd = { version = "1.0", optional = true }
 
 [dev-dependencies]
 futures = "0.3.24"
@@ -20,4 +21,4 @@ tokio = { version = "1.21.0", features = ["macros", "net", "rt-multi-thread"] }
 [features]
 default = ["fd"]
 addr_with_port = []
-fd = []
+fd = ["dep:listenfd"]
